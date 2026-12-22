@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <meta name="theme-color" content="#000000" />
-  <meta name="nx-build" content="2026-12-21-r33" />
+  <meta name="nx-build" content="2026-12-22-r34" />
   <script>try{var _h=(location.hash||'')+(location.search||'');window.__nxRec=/type=recovery/.test(_h)?1:0;var _m=/error_description=([^&]+)/.exec(_h);window.__nxRecErr=_m?decodeURIComponent(_m[1].replace(/\+/g,' ')):'';if(!window.__nxRec&&/error_code=/.test(_h))window.__nxRec=2;}catch(e){window.__nxRec=0;}</script><script>try{window.__nxSess=false;for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(/^sb-.+-auth-token$/.test(k)){var v=JSON.parse(localStorage.getItem(k)||'null');if(v&&(v.refresh_token||(v.currentSession&&v.currentSession.refresh_token))){window.__nxSess=true;break}}}if(window.__nxSess&&!window.__nxRec){document.documentElement.classList.add('nx-has-sess');setTimeout(function(){document.documentElement.classList.remove('nx-has-sess')},9000)}else{window.__nxSess=false}}catch(e){window.__nxSess=false}</script>
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -2569,6 +2569,40 @@ input, textarea, select { caret-color: auto; }
 /* botón para volver cuando se abre Entrar o Crear cuenta */
 .ent-close { display: none; }
 #auth-view.ent .ent-pane.active .ent-close { display: flex; position: absolute; top: 6px; right: 8px; width: 38px; height: 38px; align-items: center; justify-content: center; border-radius: 50%; border: 1px solid rgba(255,255,255,.18); background: rgba(6,7,11,.7); color: #F4EFE7; font-size: 20px; line-height: 1; z-index: 5; cursor: pointer; }
+</style>
+<style id="nx-r34">
+/* r34: avatar duplicado fuera, acceso PANEL visible, panel con 5 pestañas y estilo oscuro de cristal */
+.topbar .me-chip{display:none !important}
+#nx-nav-av.has-new{box-shadow:0 0 0 2px #000,0 0 0 4px #8FB0FF !important;border-radius:50%}
+.topbar #nx-admin-top.nx-admtop{width:auto !important;min-width:0 !important;max-width:none !important;padding:0 12px 0 10px !important;gap:6px;border-radius:999px !important;background:rgba(255,255,255,.05) !important;border:1px solid rgba(255,255,255,.16) !important;color:#EDE8F5 !important;backdrop-filter:blur(10px)}
+.nx-admtop-t{font:800 10px/1 Manrope,system-ui,sans-serif;letter-spacing:.2em}
+#nx-admin .nxa-tabs{grid-template-columns:repeat(5,1fr) !important}
+#nx-admin .nxa-sub{order:1;display:flex;gap:8px;padding:8px 16px 4px;overflow-x:auto;scrollbar-width:none}
+#nx-admin .nxa-sub[hidden]{display:none}
+#nx-admin .nxa-sub button{position:relative;flex:1 0 auto;height:36px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.04);backdrop-filter:blur(10px);color:rgba(244,239,231,.7);font-size:12px;font-weight:700}
+#nx-admin .nxa-sub button.on{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.28)}
+#nx-admin .nxa-sub .nxa-badge{display:inline-grid;place-items:center;margin-left:6px;min-width:18px;height:18px;padding:0 5px;border-radius:999px;background:#B786C7;color:#0A0A12;font:800 10px/18px system-ui}
+#nx-admin .nxa-tabs button.on{background:rgba(255,255,255,.1) !important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22) !important}
+#nx-admin .nxa-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#nx-admin .nxa-st{display:flex;flex-direction:column;gap:4px;align-items:flex-start;text-align:left;padding:14px 14px;border-radius:18px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.035);backdrop-filter:blur(12px);color:#F4EFE7;font:inherit}
+#nx-admin .nxa-st b{font-size:26px;font-weight:800;line-height:1;letter-spacing:-.01em}
+#nx-admin .nxa-st span{font-size:12px;color:rgba(244,239,231,.6)}
+#nx-admin button.nxa-st:active{transform:scale(.97)}
+#nx-admin .nxa-st.nxa-go{flex-direction:row;align-items:center;gap:10px;min-height:56px}
+#nx-admin .nxa-st.nxa-go span{font-size:13px;color:#F4EFE7;font-weight:700}
+#nx-admin .nxa-card{display:flex;flex-direction:column;gap:10px;padding:14px;border-radius:20px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.035);backdrop-filter:blur(12px)}
+#nx-admin .nxa-in{width:100%;box-sizing:border-box;padding:12px 14px;border-radius:14px;border:1px solid rgba(255,255,255,.1);background:rgba(0,0,0,.35);color:#F4EFE7;font:inherit;font-size:15px;resize:none}
+#nx-admin .nxa-btn{width:100%;height:46px;border-radius:14px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.12);color:#fff;font-weight:800;font-size:14px;letter-spacing:.02em}
+#nx-admin .nxa-btn.ghost{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.12);font-weight:700}
+#nx-admin .nxa-btn:active{transform:scale(.98)}
+#nx-admin .nxa-btn:disabled{opacity:.5}
+#nx-admin .nxa-line{display:flex;align-items:center;gap:10px;justify-content:space-between;font-size:14px;color:#F4EFE7}
+#nx-admin .nxa-line .nxa-k{color:rgba(244,239,231,.6)}
+#nx-admin .nxa-dot{display:inline-block;width:9px;height:9px;border-radius:50%;flex:none}
+#nx-admin .nxa-dot.ok{background:#3DDC84;box-shadow:0 0 10px rgba(61,220,132,.6)}
+#nx-admin .nxa-dot.bad{background:#FF5C5C;box-shadow:0 0 10px rgba(255,92,92,.5)}
+#nx-admin .nxa-line:has(.nxa-dot){justify-content:flex-start}
+
 </style>
 </head>
 
@@ -5358,6 +5392,7 @@ input, textarea, select { caret-color: auto; }
       if (!chip) return;
       const news = nxStories.some((g) => g.authorId !== uid) || nxLives.length > 0 || unreadChatCount > 0;
       chip.classList.toggle('has-new', news);
+      const nv = document.getElementById('nx-nav-av'); if (nv) nv.classList.toggle('has-new', news);
     }
     /* (eliminada duplicada: nxPostStory) */
     function nxCloseStory() {
@@ -7738,21 +7773,23 @@ input, textarea, select { caret-color: auto; }
         } catch (_) {}
       };
       beat(); setInterval(beat, 60000);
-      nxAdminInit();
+      nxAdminInit(); setTimeout(nxAdminInit, 5000); setTimeout(nxAdminInit, 15000);
     }
     /* ===== Panel de administrador (solo tu cuenta) ===== */
     let nxAdmRows = [], nxAdmTab = 'res', nxAdmQ = '';
     async function nxAdminInit() {
       try {
         const client = ensureClient(); if (!client || document.getElementById('nx-admin-top')) return;
-        const { data } = await client.rpc('nx_is_admin');
-        if (data !== true) return;
+        let ok = false;
+        try { const r = await client.rpc('nx_is_admin'); ok = r.data === true; } catch (_) {}
+        if (!ok && typeof myProfile !== 'undefined' && myProfile && myProfile.is_admin) ok = true;
+        if (!ok) return;
         const host = document.querySelector('.topbar .topbar-right');
         if (!host) return;
         const b = document.createElement('button');
         b.id = 'nx-admin-top'; b.type = 'button'; b.className = 'nx-admtop';
         b.setAttribute('aria-label', 'Panel de administrador');
-        b.innerHTML = '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><i id="nx-admtop-n" hidden></i>';
+        b.innerHTML = '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><span class="nx-admtop-t">PANEL</span><i id="nx-admtop-n" hidden></i>';
         b.onclick = nxAdminOpen;
         host.prepend(b);
         window.nxAdmTopCount = async function () {
@@ -7802,17 +7839,13 @@ input, textarea, select { caret-color: auto; }
       const o = document.createElement('div');
       o.id = 'nx-admin';
       o.innerHTML = `<div class="nxa-top"><div class="nxa-brand"><svg class="nxa-mk" viewBox="0 0 64 64" aria-hidden="true"><use href="#nexo-mark"/></svg><div><h2>Panel</h2><small>CENTRO DE CONTROL</small></div></div><div class="nxa-acts"><button type="button" class="nxa-bell" id="nxa-bell" aria-label="Avisos push en este equipo" title="Avisos push en este equipo"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10.3 20a1.9 1.9 0 0 0 3.4 0"/></svg></button><button type="button" class="nxa-x" aria-label="Cerrar">×</button></div></div>
-        <div class="nxa-tabs"><button type="button" data-t="res" class="on"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Resumen</span></button><button type="button" data-t="usr"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.8c2 .6 3.3 2.3 3.6 5.2"/></svg><span>Usuarios</span></button><button type="button" data-t="rev"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-8 8"/></svg><span>Fotos</span></button><button type="button" data-t="cre"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.5 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg><span>Modelos</span></button><button type="button" data-t="alb"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg><span>Álbumes</span></button><button type="button" data-t="rep"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg><span>Reportes</span></button></div>
+        ${nxAdmTabsHtml()}
         <div class="nxa-body" id="nxa-body"></div>`;
       document.body.appendChild(o);
       const bl = o.querySelector('#nxa-bell');
       if (bl) { bl.onclick = () => nxBellTap(bl); nxAdmBellSync(bl); }
       o.querySelector('.nxa-x').onclick = () => { o.remove(); if (window.nxAdmTopCount) window.nxAdmTopCount(); };
-      o.querySelectorAll('.nxa-tabs button').forEach((b) => b.onclick = () => {
-        nxAdmTab = b.dataset.t;
-        o.querySelectorAll('.nxa-tabs button').forEach((x) => x.classList.toggle('on', x === b));
-        nxAdmRender();
-      });
+      o.querySelectorAll('.nxa-tabs button, .nxa-sub button').forEach((b) => b.onclick = () => nxAdmGo(b.dataset.t));
       nxAdmLoad();
       nxAdmBadges();
       let lastTot = -1;
@@ -7834,10 +7867,10 @@ input, textarea, select { caret-color: auto; }
         cnt(c.from('nx_album_requests').select('requester_id', { count: 'exact', head: true }).eq('status', 'pending')),
       ]);
       const modelos = new Set([...iR, ...cR, ...pR, ...wR]).size;
-      const set = (t, n) => { const b = document.querySelector(`#nx-admin .nxa-tabs button[data-t="${t}"]`); if (!b) return; let i = b.querySelector('.nxa-badge'); if (!n) { i?.remove(); return; } if (!i) { i = document.createElement('i'); i.className = 'nxa-badge'; b.appendChild(i); } i.textContent = n; };
+      const set = (t, n) => { const b = document.querySelector(`#nx-admin [data-t="${t}"]`); if (!b) return; let i = b.querySelector('.nxa-badge'); if (!n) { i?.remove(); return; } if (!i) { i = document.createElement('i'); i.className = 'nxa-badge'; b.appendChild(i); } i.textContent = n; };
       const pic = (nxAdmRows || []).filter((r) => (r.handle_status === 'pending' && r.handle) || (r.avatar_status === 'pending' && r.avatar_url) || (r.cover_status === 'pending' && r.cover_path)).length;
       window.nxAdmCounts = { rev: pic, cre: modelos, alb };
-      set('rev', pic); set('cre', modelos); set('alb', 0);
+      set('rev', pic); set('cre', modelos); set('alb', 0); set('grp', pic + modelos + alb);
       return pic + modelos + alb;
     }
     async function nxAdmReports(body) {
@@ -7991,12 +8024,125 @@ input, textarea, select { caret-color: auto; }
         if (p < 1 && document.body.contains(root)) requestAnimationFrame(step);
       })(t0);
     }
+    function nxAdmIco(d) { return '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + '</svg>'; }
+    function nxAdmTabsHtml() {
+      const t = (k, label, d, on) => `<button type="button" data-t="${k}"${on ? ' class="on"' : ''}>${nxAdmIco(d)}<span>${label}</span></button>`;
+      return '<div class="nxa-tabs">' +
+        t('res', 'Resumen', '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>', true) +
+        t('usr', 'Usuarios', '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.8c2 .6 3.3 2.3 3.6 5.2"/>') +
+        t('grp', 'Revisar', '<path d="M4 13l3-8h10l3 8v6H4z"/><path d="M4 13h5l1 2h4l1-2h5"/>') +
+        t('tool', 'Herramientas', '<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/>') +
+        t('set', 'Ajustes', '<path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/>') +
+        '</div><div class="nxa-sub" id="nxa-sub" hidden>' +
+        [['rev', 'Fotos'], ['cre', 'Modelos'], ['alb', 'Álbumes'], ['rep', 'Reportes']].map(([k, l]) => `<button type="button" data-t="${k}">${l}</button>`).join('') + '</div>';
+    }
     function nxAdmGo(tab) {
+      const REV = ['rev', 'cre', 'alb', 'rep'];
+      if (tab === 'grp') { const k = window.nxAdmCounts || {}; tab = window.nxAdmLastRev || (k.rev ? 'rev' : k.cre ? 'cre' : k.alb ? 'alb' : 'rev'); }
+      const isRev = REV.includes(tab);
+      if (isRev) window.nxAdmLastRev = tab;
       nxAdmTab = tab;
-      document.querySelectorAll('#nx-admin .nxa-tabs button').forEach((x) => x.classList.toggle('on', x.dataset.t === tab));
+      document.querySelectorAll('#nx-admin .nxa-tabs button').forEach((x) => x.classList.toggle('on', x.dataset.t === tab || (x.dataset.t === 'grp' && isRev)));
+      document.querySelectorAll('#nx-admin .nxa-sub button').forEach((x) => x.classList.toggle('on', x.dataset.t === tab));
+      const sub = document.getElementById('nxa-sub'); if (sub) sub.hidden = !isRev;
       if (tab === 'res') { nxAdmLoad(); return; }
       nxAdmRender();
     }
+    async function nxAdmStats(body) {
+      const c = ensureClient(); if (!c) return;
+      const iso = (h) => new Date(Date.now() - h * 36e5).toISOString();
+      const cnt = (q) => q.then((r) => (r.error ? null : (r.count ?? 0))).catch(() => null);
+      const [msg, posts, rep, mod, push] = await Promise.all([
+        cnt(c.from('messages').select('*', { count: 'exact', head: true }).gte('created_at', iso(24))),
+        cnt(c.from('nexear_posts').select('*', { count: 'exact', head: true }).gte('created_at', iso(24))),
+        cnt(c.from('nx_reports').select('*', { count: 'exact', head: true })),
+        cnt(c.from('nx_creators').select('*', { count: 'exact', head: true }).eq('status', 'aprobado').gt('paid_until', new Date().toISOString())),
+        cnt(c.from('push_subscriptions').select('*', { count: 'exact', head: true })),
+      ]);
+      const put = (k, v) => { const e = body.querySelector(`[data-st="${k}"]`); if (e) e.textContent = v == null ? '–' : v; };
+      put('msg', msg); put('posts', posts); put('rep', rep); put('mod', mod); put('push', push);
+    }
+    function nxAdmRpcMsg(e) {
+      const m = String((e && e.message) || e || '');
+      return /could not find|PGRST202|does not exist|schema cache/i.test(m) ? 'Falta instalar el SQL de la r34 en Supabase' : 'No se pudo: ' + m;
+    }
+    function nxAdmTools(body) {
+      const I = nxAdmIco;
+      const go = (k, label, d) => `<button type="button" class="nxa-st nxa-go" data-go="${k}">${I(d)}<span>${label}</span></button>`;
+      body.innerHTML = `
+        <h3 class="nxa-h">AVISO A TODOS</h3>
+        <div class="nxa-card">
+          <input id="nxa-bt" class="nxa-in" maxlength="60" placeholder="Título (ej. Novedades en NEXO)" autocomplete="off">
+          <textarea id="nxa-bb" class="nxa-in" maxlength="140" rows="3" placeholder="Mensaje corto"></textarea>
+          <button type="button" class="nxa-btn" id="nxa-send">Enviar aviso</button>
+          <small class="nxa-m">Llega como notificación a quien tenga los avisos activados, aunque tenga la app cerrada.</small>
+        </div>
+        <h3 class="nxa-h">ATAJOS</h3>
+        <div class="nxa-stats">
+          ${go('rep', 'Reportes', '<path d="M5 21V4h11l-1.5 4L16 12H5"/>')}
+          ${go('cre', 'Modelos por revisar', '<path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.5 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/>')}
+          ${go('rev', 'Fotos y nombres', '<rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-8 8"/>')}
+          ${go('sus', 'Suspendidos', '<circle cx="12" cy="12" r="9"/><path d="m5.6 5.6 12.8 12.8"/>')}
+        </div>
+        <h3 class="nxa-h">MANTENIMIENTO</h3>
+        <div class="nxa-card">
+          <button type="button" class="nxa-btn ghost" id="nxa-test">Probar aviso en este equipo</button>
+          <button type="button" class="nxa-btn ghost" id="nxa-link">Copiar enlace de la app</button>
+          <button type="button" class="nxa-btn ghost" id="nxa-upd">Actualizar la app</button>
+        </div>`;
+      body.querySelectorAll('[data-go]').forEach((b) => { b.onclick = () => { if (b.dataset.go === 'sus') { window.nxAdmF = 'sus'; nxAdmGo('usr'); } else nxAdmGo(b.dataset.go); }; });
+      body.querySelector('#nxa-send').onclick = () => {
+        const t = body.querySelector('#nxa-bt').value.trim(), m = body.querySelector('#nxa-bb').value.trim();
+        if (!t) { showToast('Escribe un título'); return; }
+        nxAdmConfirm('Se enviará a todos los usuarios con avisos activados: “' + t + '”. No se puede deshacer.', 'Enviar', async () => {
+          const { data, error } = await ensureClient().rpc('nx_admin_broadcast', { p_title: t, p_body: m });
+          if (error) { showToast(nxAdmRpcMsg(error)); return; }
+          showToast('Aviso enviado a ' + (data == null ? 0 : data) + ' personas');
+          body.querySelector('#nxa-bt').value = ''; body.querySelector('#nxa-bb').value = '';
+        });
+      };
+      body.querySelector('#nxa-test').onclick = async () => {
+        const { error } = await ensureClient().rpc('nx_admin_test_push');
+        showToast(error ? nxAdmRpcMsg(error) : 'Aviso de prueba enviado: llega en menos de un minuto');
+      };
+      body.querySelector('#nxa-link').onclick = async () => {
+        const url = location.origin + '/';
+        try { await navigator.clipboard.writeText(url); showToast('Enlace copiado'); } catch (_) { showToast(url); }
+      };
+      body.querySelector('#nxa-upd').onclick = () => {
+        showToast('Actualizando…');
+        try { navigator.serviceWorker?.getRegistration().then((r) => r && r.update()).catch(() => {}); } catch (_) {}
+        setTimeout(() => { location.replace(location.pathname + '?v=' + Date.now()); }, 600);
+      };
+    }
+    async function nxAdmSettings(body) {
+      const ver = (document.querySelector('meta[name="nx-build"]') || {}).content || '—';
+      let push = 'off';
+      try {
+        if (typeof Notification !== 'undefined' && Notification.permission === 'denied') push = 'denied';
+        else { const reg = await navigator.serviceWorker.getRegistration(); const sub = reg && await reg.pushManager.getSubscription(); if (sub && Notification.permission === 'granted') push = 'on'; }
+      } catch (_) {}
+      if (nxAdmTab !== 'set' || !document.getElementById('nxa-body')) return;
+      const me = (typeof myProfile !== 'undefined' && myProfile) || {};
+      const who = me.handle ? me.handle + '.nx' : (me.display_name || 'Administrador');
+      const label = { on: 'Activados en este equipo', off: 'Desactivados en este equipo', denied: 'Bloqueados en los ajustes del navegador' }[push];
+      body.innerHTML = `
+        <h3 class="nxa-h">ESTE EQUIPO</h3>
+        <div class="nxa-card">
+          <div class="nxa-line"><u class="nxa-dot ${push === 'on' ? 'ok' : 'bad'}"></u><span>Avisos: ${label}</span></div>
+          ${push === 'denied' ? '<small class="nxa-m">Para activarlos, permite las notificaciones de este sitio en los ajustes del navegador.</small>' : `<button type="button" class="nxa-btn ghost" id="nxa-pushbtn">${push === 'on' ? 'Volver a sincronizar avisos' : 'Activar avisos'}</button>`}
+          <div class="nxa-line"><span class="nxa-k">Versión instalada</span><span>${esc(ver)}</span></div>
+        </div>
+        <h3 class="nxa-h">CUENTA</h3>
+        <div class="nxa-card">
+          <div class="nxa-line"><span class="nxa-k">Sesión</span><span>${esc(who)}</span></div>
+          <button type="button" class="nxa-btn ghost" id="nxa-out">Cerrar sesión</button>
+        </div>`;
+      const pb = body.querySelector('#nxa-pushbtn');
+      if (pb) pb.onclick = async () => { pb.disabled = true; const r = await activarPushDetalle(true); showToast(r.ok ? 'Avisos activados en este equipo' : 'No se pudo: ' + r.why); pb.disabled = false; const bl = document.getElementById('nxa-bell'); if (bl) nxAdmBellSync(bl); nxAdmSettings(body); };
+      body.querySelector('#nxa-out').onclick = () => { const o = document.getElementById('nx-admin'); if (o) o.remove(); nxConfirmOut(); };
+    }
+
     function nxAdmRender() {
       const body = document.getElementById('nxa-body'); if (!body) return;
       const now = Date.now();
@@ -8004,6 +8150,8 @@ input, textarea, select { caret-color: auto; }
       if (nxAdmTab === 'alb') { nxAdmAlbums(body); return; }
       if (nxAdmTab === 'rep') { nxAdmReports(body); return; }
       if (nxAdmTab === 'cre') { nxAdmCreators(body); return; }
+      if (nxAdmTab === 'tool') { nxAdmTools(body); return; }
+      if (nxAdmTab === 'set') { nxAdmSettings(body); return; }
       if (nxAdmTab === 'res') {
         const ahora = nxAdmRows.filter((r) => min(r.last_seen_at) < 3).length;
         const r15 = nxAdmRows.filter((r) => min(r.last_seen_at) < 15).length;
@@ -8022,12 +8170,20 @@ input, textarea, select { caret-color: auto; }
           tile('alb', k.alb || 0, 'Álbumes', I('<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>'), true) +
           tile('usr', nxAdmRows.length, 'Usuarios', I('<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5"/>'), false) + `</div>`;
         const tot = (k.rev || 0) + (k.cre || 0) + (k.alb || 0);
+        const d0 = new Date(); d0.setHours(0, 0, 0, 0);
+        const altasHoy = nxAdmRows.filter((r) => r.registrado && new Date(r.registrado) >= d0).length;
+        const altas7 = nxAdmRows.filter((r) => r.registrado && (now - new Date(r.registrado).getTime()) < 7 * 864e5).length;
+        const susp = nxAdmRows.filter((r) => r.is_suspended).length;
+        const st = (key, v, label, go) => `<${go ? 'button type="button" data-go="' + go + '"' : 'div'} class="nxa-st"><b data-st="${key}">${v}</b><span>${label}</span></${go ? 'button' : 'div'}>`;
+        const stats = st('hoy', altasHoy, 'Altas hoy') + st('sem', altas7, 'Altas 7 días') + st('msg', '…', 'Mensajes 24 h') + st('posts', '…', 'Publicaciones 24 h') + st('rep', '…', 'Reportes', 'rep') + st('mod', '…', 'Modelos activas', 'cre') + st('sus', susp, 'Suspendidos', 'sus') + st('push', '…', 'Equipos con avisos');
         body.innerHTML = `
           <div class="nxa-todo${tot ? ' hot' : ''}">
             <div class="nxa-todo-n"><b data-n="${tot}">0</b></div>
             <div class="nxa-todo-t"><strong>${tot ? (tot === 1 ? 'cosa por revisar' : 'cosas por revisar') : 'Todo al día'}</strong><small>${tot ? 'Toca una tarjeta para atenderlas' : 'No hay nada pendiente ahora'}</small></div>
           </div>
           ${acts}
+          <h3 class="nxa-h">ACTIVIDAD</h3>
+          <div class="nxa-stats">${stats}</div>
           <h3 class="nxa-h">EN VIVO</h3>
           <div class="nxa-live">
             <div class="nxa-live-main"><u></u><b data-n="${ahora}">0</b><span>en línea<br>ahora</span></div>
@@ -8036,7 +8192,8 @@ input, textarea, select { caret-color: auto; }
           <h3 class="nxa-h">DE DÓNDE SE CONECTAN</h3>
           <div class="nxa-zones">${top.map(([z, n], i) => `<div class="nxa-bar" style="--i:${i}"><span>${esc(z.replace('America/', '').replace('_', ' '))}</span><i style="--w:${Math.round(n / mx * 100)}%"></i><em>${n}</em></div>`).join('') || '<p class="nxa-m">Sin datos todavía.</p>'}</div>`;
         nxAdmCount(body);
-        body.querySelectorAll('[data-go]').forEach((b) => { b.onclick = () => nxAdmGo(b.dataset.go); });
+        nxAdmStats(body);
+        body.querySelectorAll('[data-go]').forEach((b) => { b.onclick = () => { if (b.dataset.go === 'sus') { window.nxAdmF = 'sus'; nxAdmGo('usr'); } else nxAdmGo(b.dataset.go); }; });
         return;
       }
       if (nxAdmTab === 'usr') {
